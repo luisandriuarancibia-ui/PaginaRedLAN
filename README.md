@@ -1,5 +1,9 @@
 # 🌐 NetCore — Conectamos tu mundo
 
+🔗 **Sitio web oficial:** [https://luisandriuarancibia-ui.github.io/PaginaRedLAN/](https://luisandriuarancibia-ui.github.io/PaginaRedLAN/)
+
+---
+
 Este es el **sitio web oficial del proyecto "NetCore"**, desarrollado como parte de un proyecto académico orientado a la **implementación de una Red LAN** (Local Area Network) para optimizar la comunicación interna y la eficiencia tecnológica dentro de una institución educativa o empresa.  
 
 El sitio presenta de forma moderna y dinámica las etapas del proceso de instalación, beneficios del servicio y el equipo desarrollador.
@@ -65,6 +69,25 @@ A continuación, se presenta al equipo desarrollador del proyecto **NetCore**:
 🖼 *Imagen del equipo*
 
 <p align="center">
-  <img src="Imagen de WhatsApp 2025-10-11 a las 20.25.31_a515eb52.jpg" alt="" width="400">
+  <img src="Imagen de WhatsApp 2025-10-11 a las 20.25.31_a515eb52.jpg" alt="Equipo de trabajo NetCore" width="400">
 </p>
 
+---
+
+## 🌍 URL Pública del Proyecto
+
+📢 **Visita el sitio web oficial del proyecto aquí:**  
+👉 [https://luisandriuarancibia-ui.github.io/PaginaRedLAN/](https://luisandriuarancibia-ui.github.io/PaginaRedLAN/)
+
+---
+
+## 🧱 Estructura del Proyecto
+
+
+---
+
+## 🧾 Licencia
+
+Este proyecto fue desarrollado con fines de Promocion.  
+© 2025 **NetCore.** Todos los derechos reservados.  
+**"Conectando el futuro, un cable a la vez."**
