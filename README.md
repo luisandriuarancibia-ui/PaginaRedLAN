@@ -1,6 +1,12 @@
 # 🌐 NetCore — Conectamos tu mundo
 
-🔗 **Sitio web oficial:** [https://luisandriuarancibia-ui.github.io/PaginaRedLAN/](https://luisandriuarancibia-ui.github.io/PaginaRedLAN/)
+
+---
+
+## 🌍 URL Pública del Proyecto
+
+📢 **Visita el sitio web oficial del proyecto aquí:**  
+👉 [https://luisandriuarancibia-ui.github.io/PaginaRedLAN/](https://luisandriuarancibia-ui.github.io/PaginaRedLAN/)
 
 ---
 
@@ -72,19 +78,7 @@ A continuación, se presenta al equipo desarrollador del proyecto **NetCore**:
   <img src="Imagen de WhatsApp 2025-10-11 a las 20.25.31_a515eb52.jpg" alt="Equipo de trabajo NetCore" width="400">
 </p>
 
----
 
-## 🌍 URL Pública del Proyecto
-
-📢 **Visita el sitio web oficial del proyecto aquí:**  
-👉 [https://luisandriuarancibia-ui.github.io/PaginaRedLAN/](https://luisandriuarancibia-ui.github.io/PaginaRedLAN/)
-
----
-
-## 🧱 Estructura del Proyecto
-
-
----
 
 ## 🧾 Licencia
 
