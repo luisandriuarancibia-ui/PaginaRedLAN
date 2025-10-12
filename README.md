@@ -72,7 +72,7 @@ El sitio web ofrece una experiencia visual atractiva, informando al usuario sobr
 ## 📸 Imagen del Equipo de Trabajo
 
 A continuación, se presenta al equipo desarrollador del proyecto **NetCore**:
-🖼 *Imagen del equipo*
+🖼
 
 <p align="center">
   <img src="Imagen de WhatsApp 2025-10-11 a las 20.25.31_a515eb52.jpg" alt="Equipo de trabajo NetCore" width="400">
