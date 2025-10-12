@@ -65,11 +65,6 @@ A continuación, se presenta al equipo desarrollador del proyecto **NetCore**:
 🖼 *Imagen del equipo*
 
 <p align="center">
-  <img src="c:\Users\HP\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\69BFA2AA2B7B139FF581A806ABF0A886\Imagen de WhatsApp 2025-10-11 a las 20.25.31_a515eb52.jpg" alt="Equipo de desarrollo del Kiosko Escolar" width="400">
+  <img src="Imagen de WhatsApp 2025-10-11 a las 20.25.31_a515eb52.jpg" alt="" width="400">
 </p>
-> 📷 **Coloca aquí tu imagen del equipo**  
-> Puedes subir la imagen a la carpeta del proyecto (por ejemplo en `/img/equipo.jpg`)  
-> y luego reemplazar la ruta en el siguiente código:
 
-```markdown
-![Equipo de trabajo NetCore](img/equipo.jpg)
